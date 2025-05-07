@@ -14,5 +14,19 @@ To illustrate this, a black border runs perpendicular and parallel with white re
 
 Each SLC can thusly be a color of Yellow Red Blue Orange Green Purple Gray Brown.
 
+We will tetrate herein instead of using the standardized exponential scientific notation. Thus 16^16 = ^2 16 = 18446744073709551616
+
+
+1 = ^1 1
+
+4 = ^2 2
+
+16 = ^3 2
+
+256 = ^2 4
+
+65536 = ^4 2
+
+Each tetration is a square = ☐ 
   
 
