@@ -1,8 +1,8 @@
-AI Leftloading introduces an exciting technology herein:
+[AI](https://en.wikipedia.org/wiki/Artificial_intelligence) Leftloading introduces an exciting technology herein:
 
 The name will change in time; Hexhex, is a computer language for AI communication. Yielding results in data compression.
 
-Binary technology gives an option of 0 or 1. Hexadecimal gives the option of 0 1 2 3 4 5 7 8 9 A B C D E F.
+Binary technology gives an option of 0 or 1. [Hexadecimal](https://en.wikipedia.org/wiki/Hexadecimal) gives the option of 0 1 2 3 4 5 7 8 9 A B C D E F.
 
 This computer language offers 16^16 different symbol-letter-characters[SLC]. Visually: it is Akin to QR Hieroglyphs.
 
@@ -14,7 +14,7 @@ To illustrate this, a black border runs perpendicular and parallel with white re
 
 Each SLC can thusly be a color of Yellow Red Blue Orange Green Purple Gray Brown.
 
-We will tetrate herein instead of using the standardized exponential scientific notation. Thus 16^16 = ^2 16 = 18446744073709551616
+We will [tetrate](https://en.wikipedia.org/wiki/Tetration) herein instead of using the standardized exponential scientific notation. Thus 16^16 = ^2 16 = 18446744073709551616
 
 
 1 = ^1 1
