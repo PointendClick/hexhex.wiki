@@ -1,1 +1,18 @@
-AI leftloading
+AI Leftloading introduces an exciting technology herein:
+
+The name will change in time; Hexhex, is a computer language for AI communication. Yielding results in data compression.
+
+Binary technology gives a computer an option of 0 or 1. Hexadecimal gives the option of 0 1 2 3 4 5 7 8 9 A B C D E F.
+
+This computer language offers 16^16 different symbol-letter-characters[SLC]. Visually: it is Akin to QR Hieroglyphs.
+
+Each SLC can contain up to 256 bits, from 0-255, each a perfect square. The large Square contains within it: 256 squares. 16x16
+
+Each 16x16 perfect square contains a 4x4 perfect square each containing an SLC starting hexadecimally from 0-F.
+
+To illustrate this, a black border runs perpendicular and parallel with white representing negative space. Each SLC as black.
+
+Each SLC can thusly be a color of Yellow Red Blue Orange Green Purple Gray Brown.
+
+  
+
