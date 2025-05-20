@@ -51,3 +51,5 @@ Akin to binary, this language can achieve other shapes but hences from a simple 
 
 * This is a Tetprime that can only be exponentiated
 
+Hexhex is a ^16 2-base language.  
+
